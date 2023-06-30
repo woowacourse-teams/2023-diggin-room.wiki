@@ -4,3 +4,4 @@
 # 데일리 미팅
 - [Template](https://github.com/woowacourse-teams/2023-diggin-room/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85%5D-Template)
 - [6월 27일](https://github.com/woowacourse-teams/2023-diggin-room/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85%5D-6%EC%9B%94-27%EC%9D%BC-(%ED%99%94))
+- [6월 28일](https://github.com/woowacourse-teams/2023-diggin-room/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85%5D-6%EC%9B%94-28%EC%9D%BC-(%EC%88%98))
