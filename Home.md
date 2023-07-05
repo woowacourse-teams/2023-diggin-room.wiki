@@ -7,3 +7,5 @@
 - [6월 28일](https://github.com/woowacourse-teams/2023-diggin-room/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85%5D-6%EC%9B%94-28%EC%9D%BC-(%EC%88%98))
 - [6월 29일](https://github.com/woowacourse-teams/2023-diggin-room/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85%5D-6%EC%9B%94-29%EC%9D%BC-(%EB%AA%A9))
 - [6월 30일](https://github.com/woowacourse-teams/2023-diggin-room/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85%5D-6%EC%9B%94-30%EC%9D%BC-(%EB%AA%A9))
+- [7월 3일](https://github.com/woowacourse-teams/2023-diggin-room/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85%5D-7%EC%9B%94-3%EC%9D%BC-(%EC%9B%94))
+- [7월 4일](https://github.com/woowacourse-teams/2023-diggin-room/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85%5D-7%EC%9B%94-4%EC%9D%BC-(%ED%99%94))
