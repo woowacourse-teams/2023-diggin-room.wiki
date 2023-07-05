@@ -1,3 +1,5 @@
+# 회의록
+- [7월 4일](https://github.com/woowacourse-teams/2023-diggin-room/wiki/%5B%ED%9A%8C%EC%9D%98%EB%A1%9D%5D-7-4-%ED%9A%8C%EC%9D%98%EB%A1%9D-with-%EB%84%A4%EC%98%A4,-%EB%A0%88%EC%95%84)
 # 팀 회고
 - [Template](https://github.com/woowacourse-teams/2023-diggin-room/wiki/%5B%ED%8C%80-%ED%9A%8C%EA%B3%A0%5D-Template)
 - [1주차](https://github.com/woowacourse-teams/2023-diggin-room/wiki/%5B%ED%8C%80-%ED%9A%8C%EA%B3%A0%5D-1%EC%A3%BC%EC%B0%A8)
