@@ -1,3 +1,11 @@
+# 프로덕션 환경에선 Flyway를 활성화 시킨 이유
+현업에서는 데이터건수와 데이터베이스에 따라서 단순한 컬럼 추가라도 수십분씩 걸릴 수 있습니다. 
+이러한 작업은 서비스에 영향을 주게 됩니다.
+
+하지만 저희 서비스는 아직 규모가 작아서 해당 사항이 없고,
+dev에서 충분한 테스트를 거친후에 prod에 반영되기때문에 잘못 작성된 script가 prod 까지 반영될 가능성이 매우 적기 때문에
+개발 편의성을 위해서 Flyway를 활성화 하였습니다.
+
 # ❗ 기존에 마이그레이션된 sql 파일을 수정할 경우 `ValidateException` 이 발생한다.
 ```
 Caused by: org.flywaydb.core.api.exception.FlywayValidateException: Validate failed: Migrations have failed validation
